@@ -1,0 +1,29 @@
+PUT YOUR PICTURES IN THIS FOLDER
+
+Name each picture exactly as listed below. .jpg or .png both work.
+Any picture you skip just shows a soft colored box, so the site still looks fine.
+
+On index.html:
+  blog.jpg   (Blog screenshot)
+  copywriting.jpg   (Copywriting sample)
+  editing.jpg   (Watershed Review cover)
+  poetry.jpg   (Poem)
+  short-story.jpg   (Story first page)
+  social-media.jpg   (Post screenshot)
+  chapbook-1.jpg   (Chapbook)
+  chapbook-2.jpg   (Chapbook)
+  chapbook-3.jpg   (Chapbook)
+  chapbook-4.jpg   (Chapbook)
+  zine-1.jpg   (Zine)
+  zine-2.jpg   (Zine)
+  zine-3.jpg   (Zine)
+  zine-4.jpg   (Zine)
+On about.html:
+  photo.jpg   (Your photo)
+On copywriting.html:
+  copy-1.jpg   (Copy sample 1)
+  copy-2.jpg   (Copy sample 2)
+  copy-3.jpg   (Copy sample 3)
+  copy-4.jpg   (Copy sample 4)
+  copy-5.jpg   (Copy sample 5)
+  copy-6.jpg   (Copy sample 6)
