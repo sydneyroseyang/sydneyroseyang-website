@@ -9,6 +9,26 @@
 <style>
 body{margin:0;background:#FFFFFF}
 a{color:#121212}a:hover{color:#B0185A}
+.about-grid{display:grid;grid-template-columns:minmax(0,460px) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:64px;row-gap:24px;align-items:start}
+.about-photo{grid-column:1;grid-row:1}
+.about-text{grid-column:2;grid-row:1 / span 2}
+.more-photos{grid-column:1;grid-row:2;display:none;flex-direction:column;gap:24px}
+.about-grid:has(.more-toggle:checked) .more-photos{display:flex}
+.more-photos>div{-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
+.more-photos>div:nth-child(1){-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' preserveAspectRatio='none'%3E%3Cfilter id='a' x='-30%25' y='-30%25' width='160%25' height='160%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.03' numOctaves='4' seed='3' result='n'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n' scale='80' xChannelSelector='R' yChannelSelector='G'/%3E%3CfeGaussianBlur stdDeviation='9'/%3E%3C/filter%3E%3Cfilter id='b' x='-30%25' y='-30%25' width='160%25' height='160%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.02' numOctaves='3' seed='10' result='n'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n' scale='44' xChannelSelector='R' yChannelSelector='G'/%3E%3CfeGaussianBlur stdDeviation='7'/%3E%3C/filter%3E%3Crect x='48' y='42' width='320' height='224' rx='30' fill='white' fill-opacity='0.5' filter='url%28%23a%29'/%3E%3Crect x='66' y='58' width='280' height='190' rx='24' fill='white' filter='url%28%23b%29'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' preserveAspectRatio='none'%3E%3Cfilter id='a' x='-30%25' y='-30%25' width='160%25' height='160%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.03' numOctaves='4' seed='3' result='n'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n' scale='80' xChannelSelector='R' yChannelSelector='G'/%3E%3CfeGaussianBlur stdDeviation='9'/%3E%3C/filter%3E%3Cfilter id='b' x='-30%25' y='-30%25' width='160%25' height='160%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.02' numOctaves='3' seed='10' result='n'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n' scale='44' xChannelSelector='R' yChannelSelector='G'/%3E%3CfeGaussianBlur stdDeviation='7'/%3E%3C/filter%3E%3Crect x='48' y='42' width='320' height='224' rx='30' fill='white' fill-opacity='0.5' filter='url%28%23a%29'/%3E%3Crect x='66' y='58' width='280' height='190' rx='24' fill='white' filter='url%28%23b%29'/%3E%3C/svg%3E")}
+.more-photos>div:nth-child(2){-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' preserveAspectRatio='none'%3E%3Cfilter id='a' x='-30%25' y='-30%25' width='160%25' height='160%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.03' numOctaves='4' seed='11' result='n'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n' scale='80' xChannelSelector='R' yChannelSelector='G'/%3E%3CfeGaussianBlur stdDeviation='9'/%3E%3C/filter%3E%3Cfilter id='b' x='-30%25' y='-30%25' width='160%25' height='160%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.02' numOctaves='3' seed='18' result='n'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n' scale='44' xChannelSelector='R' yChannelSelector='G'/%3E%3CfeGaussianBlur stdDeviation='7'/%3E%3C/filter%3E%3Crect x='48' y='42' width='320' height='224' rx='30' fill='white' fill-opacity='0.5' filter='url%28%23a%29'/%3E%3Crect x='66' y='58' width='280' height='190' rx='24' fill='white' filter='url%28%23b%29'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' preserveAspectRatio='none'%3E%3Cfilter id='a' x='-30%25' y='-30%25' width='160%25' height='160%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.03' numOctaves='4' seed='11' result='n'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n' scale='80' xChannelSelector='R' yChannelSelector='G'/%3E%3CfeGaussianBlur stdDeviation='9'/%3E%3C/filter%3E%3Cfilter id='b' x='-30%25' y='-30%25' width='160%25' height='160%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.02' numOctaves='3' seed='18' result='n'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n' scale='44' xChannelSelector='R' yChannelSelector='G'/%3E%3CfeGaussianBlur stdDeviation='7'/%3E%3C/filter%3E%3Crect x='48' y='42' width='320' height='224' rx='30' fill='white' fill-opacity='0.5' filter='url%28%23a%29'/%3E%3Crect x='66' y='58' width='280' height='190' rx='24' fill='white' filter='url%28%23b%29'/%3E%3C/svg%3E")}
+@media (max-width:900px){.about-grid{grid-template-columns:minmax(0,1fr);grid-template-rows:none;row-gap:48px}.about-photo,.about-text,.more-photos{grid-column:1;grid-row:auto}.about-photo{max-width:460px}}
+.more-wrap{position:relative;display:flex;flex-direction:column;align-items:flex-start}
+.more-toggle{position:absolute;top:0;left:0;width:1px;height:1px;margin:0;opacity:0;pointer-events:none}
+.more-text{max-height:3.2em;overflow:hidden;-webkit-mask-image:linear-gradient(to bottom,rgba(0,0,0,.6) 0%,rgba(0,0,0,.2) 60%,transparent 100%);mask-image:linear-gradient(to bottom,rgba(0,0,0,.6) 0%,rgba(0,0,0,.2) 60%,transparent 100%)}
+.more-toggle:checked~.more-text{max-height:none;-webkit-mask-image:none;mask-image:none}
+.more-btn{position:relative;z-index:1;align-self:center;margin-top:-54px;display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:999px;font-family:'Archivo',sans-serif;font-weight:700;font-size:13px;letter-spacing:.1em;color:#121212;cursor:pointer;user-select:none;box-shadow:0 2px 10px rgba(18,18,18,.08)}
+.more-btn:hover{filter:brightness(.95)}
+.more-toggle:checked~.more-btn{margin-top:20px}
+.more-open{display:none}
+.more-toggle:checked~.more-btn .more-closed{display:none}
+.more-toggle:checked~.more-btn .more-open{display:inline}
+.more-toggle:focus-visible~.more-btn{outline:2px solid #121212;outline-offset:3px}
 .contact-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:48px}
 .contact-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;align-content:start;margin:0;padding-left:48px;border-left:1px solid #E6E6E6}
 .contact-field{display:flex;flex-direction:column;gap:6px;font-family:'Archivo',sans-serif;font-weight:700;font-size:12px;letter-spacing:.1em;color:#121212}
@@ -18,6 +38,10 @@ a{color:#121212}a:hover{color:#B0185A}
 .contact-wide{grid-column:1/-1}
 .contact-send{grid-column:1/-1;justify-self:end;min-height:52px;padding:0 32px;border:0;border-radius:999px;background:#121212;color:#FFFFFF;font-family:'Archivo',sans-serif;font-weight:700;font-size:13px;letter-spacing:.1em;cursor:pointer}
 .contact-send:hover{background:#B0185A}
+.contact-send:disabled{opacity:.6;cursor:default}
+.contact-status{grid-column:1/-1;margin:-12px 0 0;font-size:15px;line-height:1.5;color:#121212;text-align:right}
+.contact-status:empty{display:none}
+@media (max-width:760px){.contact-status{text-align:left}}
 @media (max-width:760px){.contact-card{grid-template-columns:minmax(0,1fr);gap:32px}.contact-form{grid-template-columns:minmax(0,1fr);padding-left:0;border-left:0;padding-top:32px;border-top:1px solid #E6E6E6}.contact-send{justify-self:stretch}}
 </style>
 </head>
@@ -34,18 +58,36 @@ a{color:#121212}a:hover{color:#B0185A}
 </nav>
 </header>
 
-<section id="top" style="max-width: 1280px; margin: 0 auto; padding: 80px 24px 96px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 48px 64px">
-<div style="flex: 1 1 340px; max-width: 460px">
+<section id="top" class="about-grid" style="max-width: 1280px; margin: 0 auto; padding: 80px 24px 96px; box-sizing: border-box">
+<div class="about-photo">
 <div style="width: 100%; aspect-ratio: 4 / 5; background: #FCE4EE; display: flex; align-items: center; justify-content: center; color: #5E5E5E; font-size: 14px; font-weight: 500; position: relative; overflow: hidden"><span>Your photo</span><img src="images/photo.jpg" alt="Photo of Sydney Rose Yang" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.png')}else{this.remove()}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div>
 </div>
-<div style="flex: 1.3 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<div class="about-text" style="min-width: 0; display: flex; flex-direction: column; gap: 28px">
 <p style="margin: 0; font-family: 'Archivo', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 0.12em; color: #555555">ABOUT ME</p>
 <h1 style="margin: 0; font-family: 'Archivo', 'Arial Black', sans-serif; font-stretch: 125%; font-weight: 900; font-size: clamp(40px, 4.7vw, 60px); line-height: 0.95; letter-spacing: -0.02em">hi, i'm<br>sydney rose yang.</h1>
 <p style="margin: 0; max-width: 560px; font-size: 20px; line-height: 1.6; color: #444444">A creative artist with a love for words in all forms. I craft many creative fictional stories and poetry, focusing in romance, fantasy, and horror genres!</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<div aria-hidden="true" style="width: 100%; max-width: 560px; display: flex; align-items: center; gap: 16px">
+<span style="flex: 1; height: 1.5px; background: #F4C2D6"></span>
+<svg width="56" height="34" viewBox="0 0 56 34" fill="none" stroke="#121212" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" style="flex: none; display: block"><path d="M26.5 17 L 18 30 L 22.5 28.5 L 24 32.5 L 28.5 18.5 Z" fill="#FF8DBB"></path><path d="M29.5 17 L 38 30 L 33.5 28.5 L 32 32.5 L 27.5 18.5 Z" fill="#FF8DBB"></path><path d="M26 14 C 20 4, 6 2, 5 10 C 4 18, 16 20, 26 15 Z" fill="#FF8DBB"></path><path d="M30 14 C 36 4, 50 2, 51 10 C 52 18, 40 20, 30 15 Z" fill="#FF8DBB"></path><rect x="24.5" y="11.5" width="7" height="7" rx="2.5" fill="#FF8DBB"></rect></svg>
+<span style="flex: 1; height: 1.5px; background: #F4C2D6"></span>
+</div>
+<div class="more-wrap" style="max-width: 560px">
+<input type="checkbox" id="about-more" class="more-toggle">
+<div class="more-text" style="display: flex; flex-direction: column; gap: 20px; font-size: 20px; line-height: 1.6; color: #444444">
+<p style="margin: 0">I was born and raised in Chico, California, and since I was a child, I've always wanted explored every creative interest I could. I've dabbled in game-making, poetry, writing, art, designing, chapbooks, editing, translating, and so much more. Each one broadens my perspective and keeps my passion for creative arts strong.</p>
+<p style="margin: 0">My first piece of creative writing was in fifth grade. I thought it to be fun, but nothing special. However, the stories and ideas kept flooding my brain and I would make a short story assignment into a long-form one. As a reader and writer, world building and fiction was always my favorite literary piece. I didn't just focus on long-form either, though. I started doing poetry and even weaved a story through that. I also made a chapbook of my poem collection and I felt one step closer to my dream of publishing my own book!</p>
+<p style="margin: 0">While growing up, my goal was to try everything. I enrolled in a creative writing class to deepen my understanding what being a writer really means, and I took internships for social media managing and editing. All of that only further inspired me to continue in my passion for writing. Wherever my future leads, I'm sure I'll always be doing something creative and I will never stop thinking of new ideas whether it be from writing or just pure imagination.</p>
+</div>
+<label for="about-more" class="more-btn" style="background: #FF8DBB"><span class="more-closed">READ MORE <span aria-hidden="true">↓</span></span><span class="more-open">SHOW LESS <span aria-hidden="true">↑</span></span></label>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px">
 <a href="index.html#writing" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; background: #121212; font-family: 'Archivo', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 0.1em; color: #FFFFFF; text-decoration: none">SEE MY PORTFOLIO →</a>
 <a href="#talk" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border: 1.5px solid #121212; border-radius: 999px; box-sizing: border-box; font-family: 'Archivo', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 0.1em; color: #121212; text-decoration: none">CONTACT ME</a>
 </div>
+</div>
+<div class="more-photos">
+<div style="width: 100%; aspect-ratio: 4 / 3; background: #F2F2F0; display: flex; align-items: center; justify-content: center; color: #5E5E5E; font-size: 14px; font-weight: 500; position: relative; overflow: hidden"><span>About photo 2</span><img src="images/photo-2.jpg" alt="Photo of Sydney Rose Yang" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.png')}else{this.remove()}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div>
+<div style="width: 100%; aspect-ratio: 4 / 3; background: #FCE4EE; display: flex; align-items: center; justify-content: center; color: #5E5E5E; font-size: 14px; font-weight: 500; position: relative; overflow: hidden"><span>About photo 3</span><img src="images/photo-3.jpg" alt="Photo of Sydney Rose Yang" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(/\.jpg$/,'.png')}else{this.remove()}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div>
 </div>
 </section>
 
@@ -62,18 +104,20 @@ a{color:#121212}a:hover{color:#B0185A}
 <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #555555">fill out the form and i'll get back to you as soon as i can!</p>
 </div>
 <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px">
-<li><a href="mailto:sydneyroseyang@gmail.com" style="display: flex; align-items: center; gap: 14px; min-height: 44px; font-size: 15px; font-weight: 600; color: #121212; text-decoration: none; overflow-wrap: anywhere"><span aria-hidden="true" style="flex: none; width: 40px; height: 40px; border-radius: 50%; background: #FF8DBB; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#121212" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>sydneyroseyang@gmail.com</a></li>
-<li><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/sydney-yang-4b3a7528b" style="display: flex; align-items: center; gap: 14px; min-height: 44px; font-size: 15px; font-weight: 600; color: #121212; text-decoration: none"><span aria-hidden="true" style="flex: none; width: 40px; height: 40px; border-radius: 50%; background: #FF8DBB; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#121212" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg></span>LinkedIn ↗</a></li>
-<li><a target="_blank" rel="noopener" href="https://sydneyyangblog.blogspot.com/" style="display: flex; align-items: center; gap: 14px; min-height: 44px; font-size: 15px; font-weight: 600; color: #121212; text-decoration: none"><span aria-hidden="true" style="flex: none; width: 40px; height: 40px; border-radius: 50%; background: #FF8DBB; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#121212" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span>my blog ↗</a></li>
+<li><a href="mailto:sydneyroseyang@gmail.com" style="display: flex; align-items: center; gap: 14px; min-height: 44px; font-size: 15px; font-weight: 600; color: #121212; text-decoration: none; overflow-wrap: anywhere"><span aria-hidden="true" style="flex: none; width: 40px; height: 40px; border-radius: 50%; background: #FF8DBB; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#121212" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg></span>sydneyroseyang@gmail.com</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/sydney-yang-4b3a7528b" style="display: flex; align-items: center; gap: 14px; min-height: 44px; font-size: 15px; font-weight: 600; color: #121212; text-decoration: none"><span aria-hidden="true" style="flex: none; width: 40px; height: 40px; border-radius: 50%; background: #FF8DBB; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#121212" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"></path></svg></span>LinkedIn ↗</a></li>
+<li><a target="_blank" rel="noopener" href="https://sydneyyangblog.blogspot.com/" style="display: flex; align-items: center; gap: 14px; min-height: 44px; font-size: 15px; font-weight: 600; color: #121212; text-decoration: none"><span aria-hidden="true" style="flex: none; width: 40px; height: 40px; border-radius: 50%; background: #FF8DBB; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#121212" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"></path></svg></span>my blog ↗</a></li>
 </ul>
 </div>
 <form class="contact-form" action="https://formsubmit.co/sydneyroseyang@gmail.com" method="POST">
 <input type="hidden" name="_subject" value="New contact from your portfolio">
 <input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="false">
 <label class="contact-field">NAME<input type="text" name="name" placeholder="your name" autocomplete="name"></label>
 <label class="contact-field">EMAIL<input type="email" name="email" required="required" placeholder="your email" autocomplete="email"></label>
 <label class="contact-field contact-wide">MESSAGE<textarea name="message" rows="3" placeholder="your message"></textarea></label>
 <button type="submit" class="contact-send">SEND MESSAGE</button>
+<p class="contact-status" role="status" aria-live="polite"></p>
 </form>
 </div>
 <div style="width: 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-top: 20px; border-top: 1px solid #E2E2E0; font-size: 13px; color: #6E6E6E">
@@ -84,5 +128,37 @@ a{color:#121212}a:hover{color:#B0185A}
 </footer>
 
 </div>
+<script>
+document.querySelectorAll('form.contact-form').forEach(function (form) {
+  var status = form.querySelector('.contact-status');
+  var button = form.querySelector('.contact-send');
+  form.addEventListener('submit', function (e) {
+    if (!window.fetch) return;
+    e.preventDefault();
+    var data = {};
+    new FormData(form).forEach(function (value, key) { data[key] = value; });
+    button.disabled = true;
+    button.textContent = 'SENDING...';
+    status.textContent = '';
+    fetch('https://formsubmit.co/ajax/sydneyroseyang@gmail.com', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(data)
+    }).then(function (r) { return r.json(); }).then(function (res) {
+      if (res.success === true || res.success === 'true') {
+        form.reset();
+        status.textContent = 'thank you! your message was sent.';
+      } else {
+        status.textContent = res.message || "couldn't send that. please email me at sydneyroseyang@gmail.com.";
+      }
+    }).catch(function () {
+      status.textContent = "couldn't send that. please email me at sydneyroseyang@gmail.com.";
+    }).then(function () {
+      button.disabled = false;
+      button.textContent = 'SEND MESSAGE';
+    });
+  });
+});
+</script>
 </body>
 </html>

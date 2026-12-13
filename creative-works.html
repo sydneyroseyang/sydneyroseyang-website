@@ -18,6 +18,10 @@ a{color:#121212}a:hover{color:#B0185A}
 .contact-wide{grid-column:1/-1}
 .contact-send{grid-column:1/-1;justify-self:end;min-height:52px;padding:0 32px;border:0;border-radius:999px;background:#121212;color:#FFFFFF;font-family:'Archivo',sans-serif;font-weight:700;font-size:13px;letter-spacing:.1em;cursor:pointer}
 .contact-send:hover{background:#B0185A}
+.contact-send:disabled{opacity:.6;cursor:default}
+.contact-status{grid-column:1/-1;margin:-12px 0 0;font-size:15px;line-height:1.5;color:#121212;text-align:right}
+.contact-status:empty{display:none}
+@media (max-width:760px){.contact-status{text-align:left}}
 @media (max-width:760px){.contact-card{grid-template-columns:minmax(0,1fr);gap:32px}.contact-form{grid-template-columns:minmax(0,1fr);padding-left:0;border-left:0;padding-top:32px;border-top:1px solid #E6E6E6}.contact-send{justify-self:stretch}}
 </style>
 </head>
@@ -89,10 +93,12 @@ a{color:#121212}a:hover{color:#B0185A}
 <form class="contact-form" action="https://formsubmit.co/sydneyroseyang@gmail.com" method="POST">
 <input type="hidden" name="_subject" value="New contact from your portfolio">
 <input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="false">
 <label class="contact-field">NAME<input type="text" name="name" placeholder="your name" autocomplete="name"></label>
 <label class="contact-field">EMAIL<input type="email" name="email" required="required" placeholder="your email" autocomplete="email"></label>
 <label class="contact-field contact-wide">MESSAGE<textarea name="message" rows="3" placeholder="your message"></textarea></label>
 <button type="submit" class="contact-send">SEND MESSAGE</button>
+<p class="contact-status" role="status" aria-live="polite"></p>
 </form>
 </div>
 <div style="width: 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-top: 20px; border-top: 1px solid #E2E2E0; font-size: 13px; color: #6E6E6E">
@@ -103,5 +109,37 @@ a{color:#121212}a:hover{color:#B0185A}
 </footer>
 
 </div>
+<script>
+document.querySelectorAll('form.contact-form').forEach(function (form) {
+  var status = form.querySelector('.contact-status');
+  var button = form.querySelector('.contact-send');
+  form.addEventListener('submit', function (e) {
+    if (!window.fetch) return;
+    e.preventDefault();
+    var data = {};
+    new FormData(form).forEach(function (value, key) { data[key] = value; });
+    button.disabled = true;
+    button.textContent = 'SENDING...';
+    status.textContent = '';
+    fetch('https://formsubmit.co/ajax/sydneyroseyang@gmail.com', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(data)
+    }).then(function (r) { return r.json(); }).then(function (res) {
+      if (res.success === true || res.success === 'true') {
+        form.reset();
+        status.textContent = 'thank you! your message was sent.';
+      } else {
+        status.textContent = res.message || "couldn't send that. please email me at sydneyroseyang@gmail.com.";
+      }
+    }).catch(function () {
+      status.textContent = "couldn't send that. please email me at sydneyroseyang@gmail.com.";
+    }).then(function () {
+      button.disabled = false;
+      button.textContent = 'SEND MESSAGE';
+    });
+  });
+});
+</script>
 </body>
 </html>
