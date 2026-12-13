@@ -5,26 +5,20 @@ Any picture you skip just shows a soft colored box, so the site still looks fine
 
 On index.html:
   blog.jpg   (Blog screenshot)
-  copywriting.jpg   (Copywriting sample)
+  creative-works.jpg   (Creative works image)
   editing.jpg   (Watershed Review cover)
   poetry.jpg   (Poem)
   short-story.jpg   (Story first page)
   social-media.jpg   (Post screenshot)
-  creative-1.jpg   (Creative work image 1)
-  creative-2.jpg   (Creative work image 2)
-  creative-3.jpg   (Creative work image 3)
   experience-1.jpg   (Experience image 1)
   experience-2.jpg   (Experience image 2)
   experience-3.jpg   (Experience image 3)
 On about.html:
   photo.jpg   (Your photo)
-On copywriting.html:
-  copy-1.jpg   (Copy sample 1)
-  copy-2.jpg   (Copy sample 2)
-  copy-3.jpg   (Copy sample 3)
-  copy-4.jpg   (Copy sample 4)
-  copy-5.jpg   (Copy sample 5)
-  copy-6.jpg   (Copy sample 6)
+On creative-works.html:
+  creative-1.jpg   (Creative work image 1)
+  creative-2.jpg   (Creative work image 2)
+  creative-3.jpg   (Creative work image 3)
 On social.html:
   impressions-1.jpg   (Impressions screenshot 1)
   impressions-2.jpg   (Impressions screenshot 2)
