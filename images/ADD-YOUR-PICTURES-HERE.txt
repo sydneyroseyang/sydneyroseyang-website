@@ -12,6 +12,8 @@ On index.html:
   social-media.jpg   (Post screenshot)
 On about.html:
   photo.jpg   (Your photo)
+  photo-2.jpg   (About photo 2)
+  photo-3.jpg   (About photo 3)
 On creative-works.html:
   creative-1.jpg   (Creative work image 1)
   creative-2.jpg   (Creative work image 2)
@@ -52,7 +54,8 @@ On social.html:
   collage-6.jpg   (Collage image 6)
   collage-7.jpg   (Collage image 7)
   collage-8.jpg   (Collage image 8)
-  amethystia-infinity-nikki.jpg   (Amethystia screenshot)
+  amethystia-vtubing.jpg   (Amethystia vtubing screenshot)
+  amethystia-infinity-nikki.jpg   (Amethystia Infinity Nikki screenshot)
   youtube-insights.jpg   (VanullaCookie screenshot 1)
   youtube-top-videos.jpg   (VanullaCookie screenshot 2)
   tiktok-analytics.jpg   (VanullaCookie screenshot 3)
